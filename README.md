@@ -1,5 +1,5 @@
 # 🤖 TRUST-HRI  
-### Trust-Aware Multi-Human Decision System for Robotics
+###  Continuous Trust Estimation for Adaptive Robot Decision Making in Multi-Human Interaction
 
 ---
 
